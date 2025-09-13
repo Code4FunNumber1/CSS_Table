@@ -1,0 +1,60 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+}
+
+/* Table styles */
+table {
+    /* Add your table styles here */
+    border-collapse: collapse;
+    border: 1px solid white;
+    width: 100%;
+    min-width: 500px;
+}
+
+caption {
+    /* Style the table caption */
+    font-weight: bold;
+    padding: 15px;
+    font-size: x-large;
+}
+
+th {
+    /* Style the table headers */
+    font-weight: bold;
+}
+
+/* Body styles */
+tbody {
+    /* Add tbody styles if needed */
+    border-top: 5px solid orange;
+}
+
+th, td {
+    border: 1px solid orange;
+    padding: 5px;
+}
+
+.in-stock{
+    background-color: green;
+}
+
+.low-stock {
+    background-color: orange;
+}
+.out-of-stock {
+    background-color: red;
+}
+
+tbody td:nth-child(even) {
+    background-color: #555;
+}
+
+td:nth-child(1):hover {
+    background-color: blue;
+    border: 3px dashed orange;
+}
